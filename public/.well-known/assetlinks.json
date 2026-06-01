@@ -1,0 +1,26 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.antoinecanard.screenshotinbox",
+      "sha256_cert_fingerprints": [
+        "02:77:85:05:82:A4:1F:A8:5D:D6:9F:FB:06:6E:18:87:97:DA:D5:BF:0B:CE:F5:8C:2B:5D:F8:94:9A:4C:50:8D"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.antoinecanard.sundayrecipelibrary",
+      "sha256_cert_fingerprints": [
+        "02:77:85:05:82:A4:1F:A8:5D:D6:9F:FB:06:6E:18:87:97:DA:D5:BF:0B:CE:F5:8C:2B:5D:F8:94:9A:4C:50:8D"
+      ]
+    }
+  }
+]
