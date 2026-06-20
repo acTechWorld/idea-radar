@@ -1,0 +1,4 @@
+praw>=7.8,<8
+python-dotenv>=1.0,<2
+fastapi>=0.115,<1
+uvicorn[standard]>=0.34,<1
