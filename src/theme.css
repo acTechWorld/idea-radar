@@ -1,0 +1,188 @@
+:root[data-theme="light"] {
+  color-scheme: light;
+  color: #252820;
+  --bg: #f5f6f2;
+  --panel: #fff;
+  --panel2: #f1f3ed;
+  --line: #e1e4dc;
+  --muted: #73796e;
+  --dim: #8c9188;
+  --lime: #55752b;
+  --orange: #b9643c;
+}
+
+:root[data-theme="light"] body {
+  background: radial-gradient(ellipse at 67% -18%, rgba(106, 132, 73, .12), transparent 45%), var(--bg);
+  color: #252820;
+}
+
+:root[data-theme="light"] .sidebar,
+:root[data-theme="light"] .detail-modal,
+:root[data-theme="light"] .subreddit-results {
+  color: #292d26;
+  background: #fff;
+  border-color: var(--line);
+}
+
+:root[data-theme="light"] .brand,
+:root[data-theme="light"] .hero h1,
+:root[data-theme="light"] .results-heading h2,
+:root[data-theme="light"] .metric b,
+:root[data-theme="light"] .post-title,
+:root[data-theme="light"] .subreddit-result,
+:root[data-theme="light"] .detail-modal h2 {
+  color: #292d26;
+}
+
+:root[data-theme="light"] .brand-beta,
+:root[data-theme="light"] .workspace-switch,
+:root[data-theme="light"] .profile,
+:root[data-theme="light"] .topbar,
+:root[data-theme="light"] .metrics-row,
+:root[data-theme="light"] .metric,
+:root[data-theme="light"] .page-footer,
+:root[data-theme="light"] .modal-actions,
+:root[data-theme="light"] .evidence-link {
+  border-color: var(--line);
+}
+
+:root[data-theme="light"] .workspace-switch,
+:root[data-theme="light"] .search-panel,
+:root[data-theme="light"] .post-card,
+:root[data-theme="light"] .signal-note,
+:root[data-theme="light"] .sources-card,
+:root[data-theme="light"] .opportunities-panel,
+:root[data-theme="light"] .detail-modal {
+  background: #fff;
+  box-shadow: 0 8px 28px #26301a0a;
+}
+
+:root[data-theme="light"] .workspace-avatar { background: #e9efdf; color: #506d37; }
+:root[data-theme="light"] .nav-item { color: #62675d; }
+:root[data-theme="light"] .nav-item:hover,
+:root[data-theme="light"] .nav-item.selected { color: #32392b; background: #edf1e7; }
+:root[data-theme="light"] .nav-label,
+:root[data-theme="light"] .breadcrumbs,
+:root[data-theme="light"] .eyebrow-date,
+:root[data-theme="light"] .section-kicker,
+:root[data-theme="light"] .metric small,
+:root[data-theme="light"] .post-rank,
+:root[data-theme="light"] .post-meta,
+:root[data-theme="light"] .post-excerpt,
+:root[data-theme="light"] .post-footer,
+:root[data-theme="light"] .post-author,
+:root[data-theme="light"] .page-footer,
+:root[data-theme="light"] .signal-note p,
+:root[data-theme="light"] .analysis-summary,
+:root[data-theme="light"] .ai-panel > p,
+:root[data-theme="light"] .detail-modal > p,
+:root[data-theme="light"] .modal-text,
+:root[data-theme="light"] .detail-modal ul { color: #74796f; }
+:root[data-theme="light"] .privacy-card { border-color: #e2e8d9; background: #f4f6f0; }
+:root[data-theme="light"] .privacy-card p { color: #737a6d; }
+:root[data-theme="light"] .new-research { border-color: #cbd4c2; color: #58634f; }
+:root[data-theme="light"] .new-research:hover { border-color: #83956d; color: #3c4e2f; }
+:root[data-theme="light"] .breadcrumbs b { color: #454b40; }
+:root[data-theme="light"] .hero-copy > p { color: #74796f; }
+:root[data-theme="light"] .hero-stamp { border-color: #dfe4d8; color: #77836b; }
+:root[data-theme="light"] .stamp-line { background: #d4dacd; }
+:root[data-theme="light"] .search-panel { border-color: #dfe3d9; }
+:root[data-theme="light"] .search-main,
+:root[data-theme="light"] .subreddit-row,
+:root[data-theme="light"] .subreddit-lookup { border-color: #e5e8e0; }
+:root[data-theme="light"] .search-main input,
+:root[data-theme="light"] .subreddit-lookup-input input { color: #30362b; }
+:root[data-theme="light"] .search-main input::placeholder,
+:root[data-theme="light"] .subreddit-lookup-input input::placeholder { color: #999f93; }
+:root[data-theme="light"] .search-main kbd,
+:root[data-theme="light"] .sub-chip { border-color: #dfe4d8; color: #697264; background: #f7f8f4; }
+:root[data-theme="light"] .select-wrap { border-color: #e1e5dc; color: #70776b; }
+:root[data-theme="light"] .select-wrap select { color: #454b40; }
+:root[data-theme="light"] .select-wrap option { background: #fff; color: #30362b; }
+:root[data-theme="light"] .sub-chip.active { border-color: #a8b994; color: #465b34; background: #edf2e5; }
+:root[data-theme="light"] .filter-label,
+:root[data-theme="light"] .source-count { color: #798073; }
+:root[data-theme="light"] .metric { border-color: #e5e8e1; }
+:root[data-theme="light"] .metric-icon.orange { background: #f7ede4; color: #a95d31; }
+:root[data-theme="light"] .metric-icon.lilac { background: #f0edf8; color: #7961a1; }
+:root[data-theme="light"] .metric-icon.green { background: #edf2e5; color: #5c7938; }
+:root[data-theme="light"] .metric b i { color: #54792f; }
+:root[data-theme="light"] .post-card { border-color: #e3e6df; }
+:root[data-theme="light"] .post-card:hover { border-color: #bbc8aa; }
+:root[data-theme="light"] .post-meta b { color: #62695c; }
+:root[data-theme="light"] .post-flair { color: #546b38; background: #edf2e4; }
+:root[data-theme="light"] .post-title:hover,
+:root[data-theme="light"] .open-source:hover,
+:root[data-theme="light"] .add-source:hover { color: #4d7028; }
+:root[data-theme="light"] .post-stat svg { color: #737c69; }
+:root[data-theme="light"] .post-stat small { color: #858b80; }
+:root[data-theme="light"] .quiet-button,
+:root[data-theme="light"] .sort-button { border-color: #e0e4dc; color: #656c60; }
+:root[data-theme="light"] .quiet-button:hover,
+:root[data-theme="light"] .sort-button:hover { border-color: #aebd9b; color: #435638; }
+:root[data-theme="light"] .demo-label { color: #996032; }
+:root[data-theme="light"] .ai-panel { border-color: #dce4d2; background: radial-gradient(ellipse at 90% 0%, #e8eedc, transparent 55%), linear-gradient(135deg, #f7f9f3, #eef2e9); }
+:root[data-theme="light"] .ai-panel:after { border-color: #6a8b3518; box-shadow: 0 0 0 18px #6a8b3510, 0 0 0 37px #6a8b3508; }
+:root[data-theme="light"] .ai-orb { background: #e5ecd9; }
+:root[data-theme="light"] .ai-label,
+:root[data-theme="light"] .ai-panel h3 { color: #3b4630; }
+:root[data-theme="light"] .ai-online { color: #61724e; }
+:root[data-theme="light"] .ai-foot { color: #737c69; }
+:root[data-theme="light"] .note-label,
+:root[data-theme="light"] .sources-head,
+:root[data-theme="light"] .panel-heading { color: #69745e; }
+:root[data-theme="light"] .source-line { border-color: #e5e8e0; color: #58614f; }
+:root[data-theme="light"] .source-line > span:last-child { color: #7c8374; }
+:root[data-theme="light"] .opportunity-card { border-color: #e1e6d9; color: #414a37; background: #f7f9f3; }
+:root[data-theme="light"] .opp-score { color: #4e702b; background: #e9f0dd; }
+:root[data-theme="light"] .opportunity-card small { color: #7c8475; }
+:root[data-theme="light"] .empty-state { border-color: #dfe4d8; color: #78806f; }
+:root[data-theme="light"] .empty-state b { color: #454d3d; }
+:root[data-theme="light"] .subreddit-lookup-input { border-color: #dfe4da; background: #f8f9f5; }
+:root[data-theme="light"] .subreddit-results { box-shadow: 0 12px 30px #1f28121a; }
+:root[data-theme="light"] .subreddit-result { border-color: #e6e9e2; }
+:root[data-theme="light"] .subreddit-result:hover,
+:root[data-theme="light"] .subreddit-result.selected { background: #f0f3eb; }
+:root[data-theme="light"] .subreddit-result b { color: #4d6038; }
+:root[data-theme="light"] .subreddit-result small,
+:root[data-theme="light"] .subreddit-hint { color: #7d8478; }
+:root[data-theme="light"] .detail-modal h4 { color: #576c3d; }
+:root[data-theme="light"] .evidence-link { border-color: #e5e8e0; color: #526a39; }
+:root[data-theme="light"] .modal-close { color: #62695c; background: #f1f3ed; }
+:root[data-theme="light"] .toast { border-color: #cbd9b9; color: #40542d; background: #f1f6e9; box-shadow: 0 8px 30px #25321a1a; }
+:root[data-theme="light"] .theme-toggle { color: #a36d20; }
+:root[data-theme="light"] .brief-controls label,
+:root[data-theme="light"] .search-library-row,
+:root[data-theme="light"] .search-library-row label,
+:root[data-theme="light"] .result-filters,
+:root[data-theme="light"] .result-filters .hide-seen,
+:root[data-theme="light"] .trends-heading small,
+:root[data-theme="light"] .trends-heading > b,
+:root[data-theme="light"] .trend-meta,
+:root[data-theme="light"] .validation-checklist label { color: #73796e; }
+:root[data-theme="light"] .brief-tag { color: #526a38; background: #edf2e4; }
+:root[data-theme="light"] .brief-controls select,
+:root[data-theme="light"] .brief-controls input,
+:root[data-theme="light"] .search-library-row select,
+:root[data-theme="light"] .result-filters select { border-color: #dfe4da; color: #42483c; background: #fff; }
+:root[data-theme="light"] .brief-controls input::placeholder { color: #999f93; }
+:root[data-theme="light"] .search-library-row { border-color: #e5e8e0; }
+:root[data-theme="light"] .trends-panel,
+:root[data-theme="light"] .validation-checklist { border-color: #dce4d2; background: #f8faf5; }
+:root[data-theme="light"] .trends-heading { border-color: #e3e8de; }
+:root[data-theme="light"] .trends-heading > div > span,
+:root[data-theme="light"] .validation-checklist > span { color: #596d43; }
+:root[data-theme="light"] .trend-topic { color: #3f4937; }
+:root[data-theme="light"] .trend-evidence a { color: #647b4c; }
+:root[data-theme="light"] .mobile-ai-cta { border-color: #d4dfc8; color: #435437; background: linear-gradient(110deg, #f0f5e9, #eaf0e3); }
+:root[data-theme="light"] .mobile-ai-copy small { color: #737e69; }
+:root[data-theme="light"] .mobile-ai-icon { color: #526f34; background: #dfe9d2; }
+:root[data-theme="light"] .post-actions .save-btn,
+:root[data-theme="light"] .saved-brief > .save-btn { border-color: #dfe4da; background: #f6f8f3; }
+.icon-btn.theme-toggle { border: 1px solid transparent; border-radius: 5px; }
+.icon-btn.theme-toggle:hover { background: #ffffff12; }
+.cloud-button{min-height:29px;padding:0 8px;border:1px solid #42473e;border-radius:4px;color:#b8c4a9;background:#252821;font:9px var(--mono);letter-spacing:.25px;cursor:pointer}
+.cloud-button:hover:not(:disabled){border-color:#768665;color:#e0ebd4}
+.cloud-button:disabled{opacity:.5;cursor:not-allowed}
+:root[data-theme="light"] .cloud-button{border-color:#dfe4d8;color:#536447;background:#fff}
+:root[data-theme="light"] .cloud-button:hover:not(:disabled){border-color:#9eaf8d}
